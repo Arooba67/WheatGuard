@@ -1,0 +1,10 @@
+build/
+.dart_tool/
+android/.gradle/
+android/*.hprof
+android/*.log
+.idea/
+*.iml
+local.properties
+lib/constants/api_keys.dart
+android/app/google-services.json
