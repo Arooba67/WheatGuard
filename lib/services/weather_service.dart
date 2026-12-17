@@ -19,7 +19,7 @@ class WeatherData {
 
 class WeatherService {
   // IMPORTANT: The user should replace this with their own OpenWeatherMap API key
-  static const String _apiKey = "a114b9c1acd76c4951d6f873e2d84379";
+  static const String _apiKey = "Your_api_key";
 
   Future<WeatherData?> fetchWeather() async {
     try {
